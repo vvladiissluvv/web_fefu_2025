@@ -1,0 +1,29 @@
+{% extends "fefu_lab/base.html" %}
+
+{% block title %}О нас - FEFU{% endblock %}
+
+{% block content %}
+<h2>О нашей лабораторной работе</h2>
+
+<div style="display: flex; gap: 2rem; margin-top: 2rem;">
+    <div style="flex: 1;">
+        <h3>Цели работы:</h3>
+        <ul>
+            <li>Освоить основы работы с Django</li>
+            <li>Реализовать систему маршрутизации URL</li>
+            <li>Изучить работу представлений (Views)</li>
+            <li>Настроить статические и динамические маршруты</li>
+        </ul>
+    </div>
+    
+    <div style="flex: 1;">
+        <h3>Технологии:</h3>
+        <ul>
+            <li>Python 3.8+</li>
+            <li>Django 5.2+</li>
+            <li>HTML/CSS</li>
+            <li>Git для контроля версий</li>
+        </ul>
+    </div>
+</div>
+{% endblock %}

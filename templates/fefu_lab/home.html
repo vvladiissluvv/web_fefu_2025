@@ -1,0 +1,21 @@
+﻿{% extends 'fefu_lab/base.html' %}
+
+{% block title %}Главная страница - FEFU{% endblock %}
+
+{% block content %}
+<h2>Добро пожаловать на главную страницу!</h2>
+<p>Это главная страница нашего веб-приложения на Django.</p>
+
+<div style="margin-top: 2rem;">
+    <h3>Доступные страницы:</h3>
+    <ul>
+        <li><a href="{% url 'about' %}">О нас</a></li>
+        <li><a href="{% url 'student_profile' student_id=1 %}">Профиль студента (ID: 1)</a></li>
+        <li><a href="{% url 'student_profile' student_id=2 %}">Профиль студента (ID: 2)</a></li>
+        <li><a href="{% url 'student_profile' student_id=3 %}">Профиль студента (ID: 3)</a></li>
+        <li><a href="{% url 'course_detail' course_slug='python-basic' %}">Курс: Python Basic</a></li>
+        <li><a href="{% url 'course_detail' course_slug='web-development' %}">Курс: Web Development</a></li>
+        <li><a href="{% url 'course_detail' course_slug='data-science' %}">Курс: Data Science</a></li>
+    </ul>
+</div>
+{% endblock %}
